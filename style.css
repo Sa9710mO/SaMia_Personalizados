@@ -1,0 +1,34 @@
+/* style.css - Diseño simple para todo el sitio */
+body { font-family: Arial, sans-serif; margin: 0; padding: 0; text-align: center; color: #333; }
+
+/* Menú de Navegación */
+header { padding: 20px; border-bottom: 1px solid #ddd; }
+.logo { font-size: 24px; font-weight: bold; margin-bottom: 10px; display: block; }
+nav a { margin: 0 10px; text-decoration: none; color: #555; }
+nav a:hover, nav a.activo { color: black; font-weight: bold; }
+
+/* Contenedor Principal */
+.contenedor { max-width: 1000px; margin: 0 auto; padding: 20px; }
+
+/* Imágenes responsivas */
+img { max-width: 100%; height: auto; }
+
+/* Cuadrícula de Productos (Para Shop y Catálogo) */
+.galeria { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; margin-top: 20px; }
+.producto { text-align: left; }
+.producto a { text-decoration: none; color: black; }
+.producto p { font-size: 14px; margin-top: 5px; }
+
+/* Página de Detalle de Producto */
+.detalle-flex { display: flex; gap: 40px; text-align: left; margin-top: 40px; }
+.detalle-img { flex: 1; }
+.detalle-info { flex: 1; }
+
+/* Botones */
+.boton { display: inline-block; padding: 10px 20px; background: black; color: white; text-decoration: none; margin-top: 20px; }
+
+/* Móvil */
+@media (max-width: 600px) {
+    .galeria { grid-template-columns: repeat(2, 1fr); }
+    .detalle-flex { flex-direction: column; }
+}
